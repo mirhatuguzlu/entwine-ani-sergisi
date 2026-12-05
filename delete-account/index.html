@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your account · Entwine</title>
+<meta name="theme-color" content="#FFF9EC">
+<link rel="stylesheet" href="../legal.css">
+</head>
+<body>
+<header><a class="brand" href="../">Entwine</a><button id="lang" class="lang" type="button" aria-label="Language">EN</button></header>
+<main>
+<h1><span class="tr">Hesabını sil</span><span class="en">Delete your account</span></h1>
+<p class="date"><span class="tr">Entwine · hesap ve veri silme</span><span class="en">Entwine · account and data deletion</span></p>
+
+<div class="tr">
+<p>Hesabını ve verilerini uygulamadan kendin silebilirsin:</p>
+<ol class="steps">
+<li>Entwine'ı aç, Profil sekmesinde sağ üstteki ⚙ (Ayarlar) simgesine dokun.</li>
+<li><b>Hesabımı sil</b> satırına dokun.</li>
+<li>Uyarıyı oku ve onayla.</li>
+</ol>
+<h2>Neler silinir</h2>
+<ul>
+<li>Hesabın, profilin, kullanıcı adın ve avatarın.</li>
+<li>Eklediğin anılar, yorumların, tepkilerin, takip ve engellerin.</li>
+<li>Yüklediğin tüm fotoğraf ve videolar, ve sahibi olduğun sergilerdeki dosyalar. <b>Sahibi olduğun sergiler diğer üyeler için de silinir.</b></li>
+<li>Mağaza kayıtların (satın alımlar Google Play'de ayrıca durur).</li>
+</ul>
+<p>Silme kalıcıdır ve geri alınamaz. Silmeden önce Ayarlar → Verilerimi indir ile verilerini kaydedebilirsin. Başka kullanıcıların sergilerine yazdığın yorumlar hesabınla birlikte silinir.</p>
+<h2>Uygulamaya erişemiyorsan</h2>
+<p>Telefonuna ulaşamıyorsan ya da uygulamayı kaldırdıysan, hesabına bağlı e-posta adresinden <a href="mailto:dev.mirhat@gmail.com">dev.mirhat@gmail.com</a> adresine "Hesabımı sil" yaz; talebi en geç 30 gün içinde yerine getiririz.</p>
+<p>Gizlilik ayrıntıları için <a href="../privacy/">Gizlilik Politikası</a>.</p>
+</div>
+<div class="en">
+<p>You can delete your account and data yourself in the app:</p>
+<ol class="steps">
+<li>Open Entwine and tap the ⚙ (Settings) icon at the top right of the Profile tab.</li>
+<li>Tap <b>Delete my account</b>.</li>
+<li>Read the warning and confirm.</li>
+</ol>
+<h2>What is deleted</h2>
+<ul>
+<li>Your account, profile, username and avatar.</li>
+<li>The memories you added, your comments, reactions, follows and blocks.</li>
+<li>All photos and videos you uploaded, and the files in exhibitions you own. <b>Exhibitions you own are deleted for the other members too.</b></li>
+<li>Your store records (purchases remain on Google Play separately).</li>
+</ul>
+<p>Deletion is permanent and cannot be undone. Before deleting you can save your data with Settings → Download my data. Comments you wrote in other people's exhibitions are deleted with your account.</p>
+<h2>If you can't open the app</h2>
+<p>If you can't reach your phone or have uninstalled the app, email <a href="mailto:dev.mirhat@gmail.com">dev.mirhat@gmail.com</a> from the address linked to your account with "Delete my account"; we will complete the request within 30 days.</p>
+<p>For privacy details see the <a href="../privacy/">Privacy Policy</a>.</p>
+</div>
+</main>
+<footer><a href="../privacy/"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a><a href="../terms/"><span class="tr">Şartlar</span><span class="en">Terms</span></a><a href="../delete-account/"><span class="tr">Hesap silme</span><span class="en">Delete account</span></a></footer>
+<script>
+  // Same rule as the home page: stored choice, else the browser language.
+  var l = ''; try { l = localStorage.getItem('lang') || ''; } catch (e) {}
+  if (l !== 'tr' && l !== 'en') l = (navigator.language || '').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+  function set(v) { document.documentElement.lang = v; document.getElementById('lang').textContent = v === 'tr' ? 'EN' : 'TR';
+    try { localStorage.setItem('lang', v); } catch (e) {} }
+  set(l);
+  document.getElementById('lang').addEventListener('click', function () { set(document.documentElement.lang === 'tr' ? 'en' : 'tr'); });
+</script>
+</body>
+</html>

@@ -18,10 +18,10 @@ const MEM = [
 const TEXT = {
   tr: { title: 'Anıların, birlikte kurduğun bir sergi.', sub: 'Koridorda yürü, bir tabloya dokun. Sıra sende: kendi fotoğrafını as.',
     soon: "Yakında Google Play'de", lang: 'EN', hint: 'Sürükle: yürü · Dokun: anıyı aç', add: 'Kendi fotoğrafını as',
-    local: 'Fotoğraf cihazından çıkmaz.', close: 'Kapat', mine: ['Senin anın', 'Şimdi', 'Bu tablo sadece senin tarayıcında. Uygulamada sevdiklerinle birlikte kurarsın.'] },
+    local: 'Fotoğraf cihazından çıkmaz.', privacy: 'Gizlilik', terms: 'Şartlar', del: 'Hesap silme', close: 'Kapat', mine: ['Senin anın', 'Şimdi', 'Bu tablo sadece senin tarayıcında. Uygulamada sevdiklerinle birlikte kurarsın.'] },
   en: { title: 'Your memories, an exhibition you build together.', sub: 'Walk the corridor, tap a painting. Your turn: hang your own photo.',
     soon: 'Coming soon to Google Play', lang: 'TR', hint: 'Drag to walk · Tap to open a memory', add: 'Hang your own photo',
-    local: 'Your photo never leaves your device.', close: 'Close', mine: ['Your memory', 'Now', 'This painting lives only in your browser. In the app you build it with the people you love.'] },
+    local: 'Your photo never leaves your device.', privacy: 'Privacy', terms: 'Terms', del: 'Delete account', close: 'Close', mine: ['Your memory', 'Now', 'This painting lives only in your browser. In the app you build it with the people you love.'] },
 };
 
 let lang = 'en';

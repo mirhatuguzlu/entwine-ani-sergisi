@@ -47,6 +47,8 @@ h1 {
 .btn:hover { background: #2A2640; }
 .pill { background: var(--lemon); color: var(--ink); }
 
+.legal { margin-top: 8px; font-size: 13px; }
+.legal a { margin: 0 8px; color: rgba(58, 53, 80, .65); pointer-events: auto; }
 .focused .hero, .focused .hint { opacity: 0; transform: translateY(12px); pointer-events: none; }
 .focused .hero .btn { pointer-events: none; }
 
