@@ -16,11 +16,25 @@
   <button id="lang" class="lang" type="button" aria-label="Language">EN</button>
 </header>
 
+<p class="hint" data-i18n="hint">Sürükle: yürü · Dokun: anıyı aç</p>
+
 <main class="hero">
   <h1 data-i18n="title">Anıların, birlikte kurduğun bir sergi.</h1>
-  <p data-i18n="sub">Fotoğraf ve videoları tablolara as, sevdiklerini davet et, koridorda birlikte gez.</p>
-  <span class="pill" data-i18n="soon">Yakında Google Play'de</span>
+  <p data-i18n="sub">Koridorda yürü, bir tabloya dokun. Sıra sende: kendi fotoğrafını as.</p>
+  <div class="actions">
+    <button id="add" class="btn" type="button" data-i18n="add">Kendi fotoğrafını as</button>
+    <span class="pill" data-i18n="soon">Yakında Google Play'de</span>
+  </div>
+  <small data-i18n="local">Fotoğraf cihazından çıkmaz.</small>
+  <input id="file" type="file" accept="image/*" hidden>
 </main>
+
+<aside id="card" class="card" hidden>
+  <button id="close" class="x" type="button" aria-label="Kapat">✕</button>
+  <h2></h2>
+  <div class="meta"></div>
+  <p class="note"></p>
+</aside>
 
 <noscript><p class="ns">Entwine: anılarını birlikte kurduğun bir sergi.</p></noscript>
 <script type="module" src="main.js"></script>
