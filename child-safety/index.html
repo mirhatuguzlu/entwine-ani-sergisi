@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Child Safety Standards · Entwine</title>
+<meta name="theme-color" content="#FFF9EC">
+<link rel="stylesheet" href="../legal.css">
+</head>
+<body>
+<header><a class="brand" href="../">Entwine</a><button id="lang" class="lang" type="button" aria-label="Language">EN</button></header>
+<main>
+<h1><span class="tr">Çocuk Güvenliği Standartları</span><span class="en">Child Safety Standards</span></h1>
+<p class="date"><span class="tr">Son güncelleme: 6 Aralık 2026</span><span class="en">Last updated: December 6, 2026</span></p>
+<div class="tr">
+<p>Entwine: Anı Sergisi çocukların cinsel istismarına ve istismar materyaline (CSAE / CSAM) karşı sıfır toleransla yaklaşır. Entwine 13 yaşından küçükler için tasarlanmamıştır.</p>
+<h2>Yasak içerik</h2>
+<p>Çocukları cinselleştiren, çocukların cinsel istismarını gösteren ya da teşvik eden her içerik; çocuklara yönelik her türlü ayartma veya cinsel amaçlı iletişim yasaktır. Bu içerikleri yükleyen hesaplar uyarısız kapatılır.</p>
+<h2>Bildirme</h2>
+<ul>
+<li><b>Uygulama içinden:</b> bir yorumun yanındaki ⋮ menüsünden <b>Yorumu şikayet et</b> → "Cinsel içerik" (ya da uygun neden). Kullanıcıyı <b>engelleyebilirsin</b>.</li>
+<li><b>E-posta:</b> <a href="mailto:dev.mirhat@gmail.com">dev.mirhat@gmail.com</a> adresine, sergi adı ve mümkünse kullanıcı adıyla yaz. Çocuk güvenliği bildirimlerine öncelik veririz.</li>
+</ul>
+<h2>Ne yaparız</h2>
+<ul>
+<li>Bildirimi inceler, ihlal eden içeriği kaldırır ve hesabı kalıcı olarak kapatırız.</li>
+<li>Çocuk cinsel istismarı materyali tespit edersek ilgili ulusal ve bölgesel yetkililere (ör. Türkiye'de Emniyet / siber suçlar birimleri, ABD'de NCMEC) bildiririz ve yasal süreçlerle iş birliği yaparız.</li>
+<li>13 yaşından küçük bir çocuğun hesabını fark edersek sileriz.</li>
+</ul>
+<h2>İletişim</h2>
+<p>Çocuk güvenliği ve CSAM önleme uygulamalarımızdan sorumlu kişi: <a href="mailto:dev.mirhat@gmail.com">dev.mirhat@gmail.com</a>.</p>
+<p>Ayrıca bkz. <a href="../terms/">Kullanım Şartları</a> ve <a href="../privacy/">Gizlilik Politikası</a>.</p>
+</div>
+<div class="en">
+<p>Entwine: Memory Gallery has zero tolerance for child sexual abuse and exploitation (CSAE / CSAM). Entwine is not designed for children under 13.</p>
+<h2>Prohibited content</h2>
+<p>Any content that sexualises children, shows or promotes child sexual abuse, and any grooming of or sexual communication with children is forbidden. Accounts that upload such content are closed without warning.</p>
+<h2>Reporting</h2>
+<ul>
+<li><b>In the app:</b> tap ⋮ next to a comment, <b>Report comment</b> → "Sexual content" (or the right reason). You can also <b>block</b> the user.</li>
+<li><b>Email:</b> write to <a href="mailto:dev.mirhat@gmail.com">dev.mirhat@gmail.com</a> with the exhibition name and, if possible, the username. We prioritise child safety reports.</li>
+</ul>
+<h2>What we do</h2>
+<ul>
+<li>We review the report, remove violating content and permanently close the account.</li>
+<li>If we find child sexual abuse material, we report it to the relevant national and regional authorities (for example the police cybercrime units in Turkey, NCMEC in the US) and cooperate with legal processes.</li>
+<li>If we become aware of an account belonging to a child under 13, we delete it.</li>
+</ul>
+<h2>Contact</h2>
+<p>The person responsible for our child safety and CSAM prevention practices: <a href="mailto:dev.mirhat@gmail.com">dev.mirhat@gmail.com</a>.</p>
+<p>See also the <a href="../terms/">Terms of Use</a> and the <a href="../privacy/">Privacy Policy</a>.</p>
+</div>
+</main>
+<footer><a href="../privacy/"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a><a href="../terms/"><span class="tr">Şartlar</span><span class="en">Terms</span></a><a href="../delete-account/"><span class="tr">Hesap silme</span><span class="en">Delete account</span></a></footer>
+<script>
+  // Same rule as the home page: stored choice, else the browser language.
+  var l = ''; try { l = localStorage.getItem('lang') || ''; } catch (e) {}
+  if (l !== 'tr' && l !== 'en') l = (navigator.language || '').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+  function set(v) { document.documentElement.lang = v; document.getElementById('lang').textContent = v === 'tr' ? 'EN' : 'TR';
+    try { localStorage.setItem('lang', v); } catch (e) {} }
+  set(l);
+  document.getElementById('lang').addEventListener('click', function () { set(document.documentElement.lang === 'tr' ? 'en' : 'tr'); });
+</script>
+</body>
+</html>
