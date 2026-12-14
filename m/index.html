@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Entwine</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    padding: 24px 16px; background: #FFF9EC; color: #3A3550;
+    font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { width: 100%; max-width: 360px; text-align: center; }
+  h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: .02em; }
+  p { margin: 0 0 28px; color: rgba(58, 53, 80, .6); }
+  a.open {
+    display: flex; align-items: center; justify-content: center;
+    height: 50px; border-radius: 25px; background: #3A3550; color: #FFF9EC;
+    font-weight: 600; text-decoration: none;
+  }
+  a.open:focus-visible { outline: 3px solid #3A3550; outline-offset: 3px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Entwine</h1>
+  <p id="msg"></p>
+  <a class="open" id="open" hidden></a>
+</main>
+<script>
+  // The ids ride in the fragment: <exhibition>.<memory>[.<view-only invite token>].
+  var ids = location.hash.slice(1).split('.');
+  var uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
+  var tr = (navigator.language || '').toLowerCase().indexOf('tr') === 0;
+  document.documentElement.lang = tr ? 'tr' : 'en';
+  var msg = document.getElementById('msg');
+  var open = document.getElementById('open');
+  var store = 'https://play.google.com/store/apps/details?id=com.mirhatuguzlu.entwine';
+  if ((ids.length === 2 || (ids.length === 3 && /^[A-Za-z0-9_-]{32}$/.test(ids[2]))) &&
+      uuid.test(ids[0]) && uuid.test(ids[1])) {
+    msg.textContent = tr ? 'Biri seninle bir anı paylaştı.' : 'Someone shared a memory with you.';
+    if (/android/i.test(navigator.userAgent)) {
+      // Opens the app on that memory; when it is not installed the browser
+      // goes to the Play Store page instead.
+      var intent = 'intent://memory/' + ids.join('/') +
+        '#Intent;scheme=entwine;package=com.mirhatuguzlu.entwine;' +
+        'S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
+      open.textContent = tr ? "Entwine'da aç" : 'Open in Entwine';
+      open.href = intent;
+      open.hidden = false;
+      location.replace(intent);
+    } else {
+      open.textContent = tr ? "Entwine'i indir" : 'Get Entwine';
+      open.href = store;
+      open.hidden = false;
+    }
+  } else {
+    msg.textContent = tr ? 'Bu link eksik ya da bozuk.' : 'This link is incomplete or broken.';
+  }
+</script>
+</body>
+</html>
